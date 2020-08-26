@@ -57,3 +57,13 @@ En tant qu'utilisateur, je veux indiquer que toutes les tâches sont actives.
 Quand je clique sur le chevron à gauche du champ de saisie  
 Alors toutes les tâches complétées s'ajoutent à la liste des tâches actives et sont retirées de la liste des tâches complétées  
 Et le nom de ces tâches n'est plus barré.
+
+### Supprimer toutes les tâches complétées
+
+En tant qu'utilisateur, je veux supprimer toutes les tâches complétées de la to-do list.
+
+**Scénario :**  
+**Pré-condition : il doit y avoir au moins une tâche complétée.**  
+Étant donné que je consulte la to-do list  
+Quand je clique sur "Clear completed"  
+Alors toutes les tâches complétées sont supprimées de la to-do list.
