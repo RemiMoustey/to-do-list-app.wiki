@@ -11,3 +11,7 @@ Comme nous le voyons sur l'illustration, le parcours dans les fichiers qui compo
 ## Étape 2 : demande et obtention des données
 
 Dans la fonction __updateCount_, le contrôleur fait appel à la fonction _getCount_ du modèle. Ensuite, la méthode _findAll_ du storage permet de sauvegarder la liste dans le localStorage, permettant de simuler une base de données. Il en est de même pour les autres fonctionnalités du CRUD. Par exemple, pour l'ajout de tâches ou pour n'importe quelle autre action dans l'application, après l'appel de la fonction _setView_ du contrôleur. En effet, le constructeur du contrôleur appelle la fonction _bind_ de la vue pour chaque type d'action. Cette fonction _bind_ utilise la fonction _$on_ définie dans **helpers.js**, qui contient un _addEventListener_ sur la cible. La fonction envoyée par le contrôleur (appelée handler dans la vue) peut alors s'exécuter pour modifier les données et appeler la fonction correspondante dans _render_, méthode de la vue.
+
+## Étape 3 : affichage des données
+
+Une fois la méthode _render_ de la vue appelée, la vue s'occupe des différentes manipulations de DOM avec certaines de ses méthodes et utilise parfois la classe _Template_ via un _innerHTML_. Les modifications sont alors affichées à l'écran de l'utilisateur.
