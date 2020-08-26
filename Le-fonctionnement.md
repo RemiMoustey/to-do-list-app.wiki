@@ -34,7 +34,7 @@ En tant qu'utilisateur, je veux indiquer qu'une tâche n'est pas complétée.
 Étant donné que je consulte la liste des tâches complétées (ou de toutes les tâches)  
 Quand je clique à gauche du nom de la tâche complétée  
 Alors la tâche s'ajoute à la liste des tâches actives et est retirée de la liste des tâches complétées  
-Et le nom de la tâche n'est plus barré
+Et le nom de la tâche n'est plus barré.
 
 ### Indiquer que toutes les tâches sont complétées
 
@@ -44,8 +44,8 @@ En tant qu'utilisateur, je veux indiquer que toutes les tâches sont complétée
 **Pré-condition : il doit y avoir au moins une tâche active.**  
 Étant donné que je consulte la liste des tâches complétées (ou de toutes les tâches)  
 Quand je clique sur le chevron à gauche du champ de saisie  
-Alors toutes les tâches actives s'ajoutent à la liste des tâches complétées et sont retirées de la liste des tâches actives
-Et le nom de ces tâches est barrés
+Alors toutes les tâches actives s'ajoutent à la liste des tâches complétées et sont retirées de la liste des tâches actives  
+Et le nom de ces tâches est barrés.
 
 ### Indiquer que toutes les tâches sont actives
 
@@ -55,5 +55,5 @@ En tant qu'utilisateur, je veux indiquer que toutes les tâches sont actives.
 **Pré-condition : il ne doit y avoir que des tâches actives dans la liste (des tâches actives ou de toutes les tâches).**  
 Étant donné que je consulte la liste des tâches actives (ou de toutes les tâches)  
 Quand je clique sur le chevron à gauche du champ de saisie  
-Alors toutes les tâches complétées s'ajoutent à la liste des tâches actives et sont retirées de la liste des tâches complétées
-Et le nom de ces tâches n'est plus barré
+Alors toutes les tâches complétées s'ajoutent à la liste des tâches actives et sont retirées de la liste des tâches complétées  
+Et le nom de ces tâches n'est plus barré.
