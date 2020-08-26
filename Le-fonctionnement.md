@@ -8,7 +8,11 @@ Ci-dessous, la description des fonctionnalités du site web à l'aide des user s
 ### Ajout d'une fonctionnalité
 
 En tant qu'utilisateur, je veux ajouter une tâche à la liste.
+
 **Scénario :**
+
 Étant donné que je saisis le nom de la tâche qui doit être ajoutée à la liste
+
 Quand je clique ailleurs que dans le champ de saisi ou que j'appuie sur "Entrée", la tâche s'ajoute à la liste.
+
 **Post-condition : la tâche est ajoutée dans la to-do list.**
