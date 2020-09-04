@@ -8,7 +8,8 @@ Le temps que met la première image ou le premier texte à s’afficher sur la p
 
 En revanche, il subsiste quelques points noirs lors du chargement de la page comme le montre l'image ci-dessus. En effet, si le premier élément se charge rapidement, le temps nécessaire pour que l’utilisateur puisse pleinement interagir avec toutes les fonctionnalités du site web est nettement plus important. Il conviendra d’être attentif sur ce point lors du scaling de notre application. De la même façon, l’élément le plus lourd nécessite un temps de chargement supérieur à la normale.  
 
-En outre, contrairement à notre application, l’application concurrente utilise des outils tiers, comme Google Analytics, ce qui tend à augmenter son temps de chargement. Il y a notamment une balise <script> appelant un service de Twitter de manière synchrone, ce qui tend à allonger le temps de chargement.  
+En outre, contrairement à notre application, l’application concurrente utilise des outils tiers, comme Google Analytics, ce qui tend à augmenter son temps de chargement. Il y a notamment une balise <script> appelant un service de Twitter de manière synchrone, ce qui tend à allonger le temps de chargement.
+![Script synchrone](https://i.ibb.co/Qrjt0qN/script.png)
 
 Quant aux publicités, elles sont bien gérées par l’application. Elles sont chargées de façon asynchrone et le temps de chargement est très faible.
 
@@ -20,7 +21,9 @@ Ces différentes anomalies de durée de chargement peuvent être évitées en r�
 
 Il serait alors intéressant de concaténer tous les fichiers JavaScript en un seul côté serveur afin de n’avoir qu’une seule requête. De plus, minifier les fichiers JavaScript et CSS améliorerait encore le temps de chargement de la page. Cela signifie supprimer les espaces, les sauts de lignes, les commentaires… Des outils en ligne réalisent cette tâche comme [celui-ci](https://www.minifier.org/).  
 
-Il faudrait aussi s’assurer que les textes sont visibles pour l’utilisateur, même lors du chargement des différentes polices. Pour cela, il est bien d’ajouter une ou plusieurs polices par défaut déjà présentes dans le navigateur en plus des polices personnalisés que ce dernier devra télécharger lors d’une première visite sur l’application.  
+Il faudrait aussi s’assurer que les textes sont visibles pour l’utilisateur, même lors du chargement des différentes polices. Pour cela, il est bien d’ajouter une ou plusieurs polices par défaut déjà présentes dans le navigateur en plus des polices personnalisés que ce dernier devra télécharger lors d’une première visite sur l’application. Pour que cette application soit une PWA, il serait nécessaire d'ajouter un viewport.
+
+![Viewport à ajouter](https://i.ibb.co/LxhhVFq/viewport.png)
 
 Concernant les publicités et même si leur chargement est géré efficacement, il est possible, pour des raisons de sécurité, de les charger via le protocole HTTPS plutôt que HTTP comme le précise l'image ci-dessous.
 
