@@ -14,6 +14,8 @@ Quant aux publicités, elles sont bien gérées par l’application. Elles sont 
 
 ## Les perspectives d’amélioration.
 
+![Améliorations performance](https://i.ibb.co/VBpG99g/suitep.png)
+
 Ces différentes anomalies de durée de chargement peuvent être évitées en réduisant le temps d’exécution du JavaScript. C’est la cause principale des ralentissements. Pour atteindre cet objectif, il faut tout d’abord ajouter l’attribut « async » ou « defer » dans les balises script situées dans l’en-tête de la page HTML, pour lui permettre de continuer de se charger, ce que le site concurrent a fait. De notre côté, nous avons placé les appels au JavaScript au bas de l’élément _body_, ce qui revient au même et a l’avantage de charger le JavaScript plus vite sur les vieux navigateurs. Mais une amélioration pourrait tout de même être apportée. Effectivement, plus il y a de fichiers JavaScript à charger, plus le chargement de la page est long.  
 
 Il serait alors intéressant de concaténer tous les fichiers JavaScript en un seul côté serveur afin de n’avoir qu’une seule requête. De plus, minifier les fichiers JavaScript et CSS améliorerait encore le temps de chargement de la page. Cela signifie supprimer les espaces, les sauts de lignes, les commentaires… Des outils en ligne réalisent cette tâche comme [celui-ci](https://www.minifier.org/).  
