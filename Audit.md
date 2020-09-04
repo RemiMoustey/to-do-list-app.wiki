@@ -4,6 +4,8 @@ Globalement, l’application met plus de temps à se charger sur un mobile que s
 
 Le temps que met la première image ou le premier texte à s’afficher sur la page est assez rapide, que ce soit sur ordinateur ou sur mobile.  
 
+![Performances application](file:///C:/Users/qwdg/Desktop/performance.png)
+
 En revanche, il subsiste quelques points noirs lors du chargement de la page. En effet, si le premier élément se charge rapidement, le temps nécessaire pour que l’utilisateur puisse pleinement interagir avec toutes les fonctionnalités du site web est nettement plus important. Il conviendra d’être attentif sur ce point lors du scaling de notre application. De la même façon, l’élément le plus lourd nécessite un temps de chargement supérieur à la normale.  
 
 En outre, contrairement à notre application, l’application concurrente utilise des outils tiers, comme Google Analytics, ce qui tend à augmenter son temps de chargement. Il y a notamment une balise <script> appelant un service de Twitter de manière synchrone, ce qui tend à allonger le temps de chargement.  
