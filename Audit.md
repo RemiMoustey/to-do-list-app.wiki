@@ -22,6 +22,8 @@ Il serait alors intéressant de concaténer tous les fichiers JavaScript en un s
 
 Il faudrait aussi s’assurer que les textes sont visibles pour l’utilisateur, même lors du chargement des différentes polices. Pour cela, il est bien d’ajouter une ou plusieurs polices par défaut déjà présentes dans le navigateur en plus des polices personnalisés que ce dernier devra télécharger lors d’une première visite sur l’application.  
 
-Concernant les publicités et même si leur chargement est géré efficacement, il est possible, pour des raisons de sécurité, de les charger via le protocole HTTPS plutôt que HTTP.  
+Concernant les publicités et même si leur chargement est géré efficacement, il est possible, pour des raisons de sécurité, de les charger via le protocole HTTPS plutôt que HTTP comme le précise l'image ci-dessous.
+
+![Publicités améliorations](https://i.ibb.co/rcKMRZw/publisher.png)
 
 **Ces éléments doivent être pris en compte dans le développement de notre application pour répondre à un possible scaling.**
